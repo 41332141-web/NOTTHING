@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nothing Headphone (1)</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, "Microsoft JhengHei", sans-serif;
+            background-color: #f5f5f5;
+            color: #111;
+        }
+
+        /* 整個網頁 */
+        #page {
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* 頂部標題 */
+        #top {
+            text-align: center;
+            background-color: #ffffff;
+            width: 100%;
+            padding: 35px 10px;
+        }
+
+        #top h1 {
+            font-size: 36px;
+            letter-spacing: 5px;
+            margin: 0;
+        }
+
+        #top p {
+            font-size: 14px;
+            letter-spacing: 3px;
+            color: #777;
+        }
+
+        /* 導覽選單 */
+        #menu {
+            background-color: #111;
+            width: 100%;
+            padding: 12px;
+            text-align: center;
+        }
+
+        #nav {
+            margin: 0;
+            padding: 0;
+            list-style-type: none;
+        }
+
+        #nav li {
+            display: inline-block;
+            margin: 0 20px;
+        }
+
+        #nav li a {
+            color: white;
+            text-decoration: none;
+            padding: 8px;
+            font-size: 15px;
+        }
+
+        #nav li a:hover,
+        #nav li a.active {
+            color: #e53935;
+        }
+
+        /* 左側介紹 */
+        #left {
+            background-color: #eeeeee;
+            float: left;
+            width: 25%;
+            min-height: 420px;
+            padding: 25px;
+        }
+
+        #left h2 {
+            font-size: 20px;
+        }
+
+        #left p {
+            line-height: 2;
+            font-size: 14px;
+        }
+
+        /* 主要內容 */
+        #main {
+            background-color: #ffffff;
+            float: left;
+            width: 75%;
+            min-height: 420px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        #main h2 {
+            font-size: 32px;
+            letter-spacing: 3px;
+        }
+
+        #main img {
+            width: 70%;
+            max-width: 500px;
+            height: auto;
+            margin: 20px auto;
+        }
+
+        #main p {
+            font-size: 16px;
+            line-height: 2;
+        }
+
+        /* 頁尾 */
+        #footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            width: 100%;
+            padding: 20px;
+            clear: both;
+            font-size: 13px;
+        }
+
+        /* 手機版 */
+        @media screen and (max-width: 600px) {
+            #left, #main {
+                width: 100%;
+                float: none;
+            }
+
+            #nav li {
+                margin: 5px;
+            }
+
+            #main img {
+                width: 100%;
+            }
+
+            #top h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="page">
+
+    <!-- 網頁標題 -->
+    <div id="top">
+        <h1>NOTHING</h1>
+        <p>HEADPHONE (1)</p>
+    </div>
+
+    <!-- 導覽列 -->
+    <div id="menu">
+        <ul id="nav">
+            <li><a href="#home" class="active">首頁</a></li>
+            <li><a href="#about">產品介紹</a></li>
+            <li><a href="#design">設計特色</a></li>
+            <li><a href="#contact">聯絡資訊</a></li>
+        </ul>
+    </div>
+
+    <!-- 左側欄 -->
+    <div id="left">
+        <h2>ABOUT NOTHING</h2>
+
+        <p>
+            Nothing 是一個以簡約設計
+            與科技創新為理念的品牌。
+        </p>
+
+        <hr>
+
+        <h3>產品資訊</h3>
+
+        <p>
+            產品名稱：Headphone (1)
+            <br>
+            產品類型：無線耳罩式耳機
+            <br>
+            品牌：Nothing
+        </p>
+    </div>
+
+    <!-- 主要內容 -->
+    <div id="main">
+
+        <h2 id="home">NOTHING HEADPHONE (1)</h2>
+
+        <p>
+            SOUND. WITHOUT DISTRACTION.
+        </p>
+
+        <img
+            src="https://nothing.tech/cdn/shop/files/Headphone_1_Black_01.png"
+            alt="Nothing Headphone (1)"
+            onerror="this.style.display='none';"
+        >
+
+        <h2 id="about">重新定義耳機設計</h2>
+
+        <p>
+            簡約外觀、獨特透明設計，
+            展現 Nothing 對科技與美學的想像。
+        </p>
+
+        <h2 id="design">DESIGN & TECHNOLOGY</h2>
+
+        <p>
+            讓音樂與設計融入日常生活。
+            <br>
+            Experience Nothing.
+        </p>
+
+        <h2 id="contact">CONTACT</h2>
+
+        <p>
+            Nothing Headphone (1) 產品介紹網站
+        </p>
+
+    </div>
+
+    <!-- 頁尾 -->
+    <div id="footer">
+        <p>© 2026 Nothing Headphone (1) Fan Website</p>
+    </div>
+
+</div>
+
+</body>
+</html>
